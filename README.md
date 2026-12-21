@@ -24,7 +24,7 @@ New modules are released here as they're ready.
 
 ## Get started
 
-**Fastest way:** click **Open in Colab** next to any module. It runs in your browser with nothing to install.
+**Fastest way:** open a module, then click **Open in Colab** next to any of its notebooks. It runs in your browser with nothing to install.
 
 <details>
 <summary><b>Prefer to run locally?</b></summary>
@@ -42,7 +42,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-All datasets are generated inside the notebooks, so nothing needs to be downloaded.
+Some modules need extra libraries: their folder has its own `requirements.txt`, and the module page says how to install it.
 
 </details>
 

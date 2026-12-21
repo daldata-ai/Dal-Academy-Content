@@ -1,5 +1,8 @@
-# Libraries used across all notebooks. Add new ones in the same PR that needs them.
+# Shared libraries for all Phase 1 notebooks. Install with: pip install -r requirements.txt
+# Modules with extra needs keep their own requirements.txt in the module folder (03, 05, 07).
 numpy>=1.24
 pandas>=2.0
 matplotlib>=3.7
+scikit-learn>=1.4
 jupyterlab>=4.0
+openai>=1.0   # optional live-LLM cells in modules 02, 04 and 07 (skipped when no key is set)

@@ -13,3 +13,10 @@ Thumbs.db
 .idea/
 ~$*
 build/
+
+# run artifacts written by module 05 notebooks
+memory_store/
+mem0_store/
+
+# files written when module 02 notebook 04 runs
+pipeline_output.csv
